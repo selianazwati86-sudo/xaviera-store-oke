@@ -1,0 +1,2 @@
+# xaviera-store-oke
+web
